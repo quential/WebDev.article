@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Century Gothic", sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Шапка */
+.title{
+    color: white;
+    margin: 5px 0 0 35px;
+    padding-bottom: 8px;
+    transition-duration: 0.5s;
+}
+
+.title:hover{
+    color: #cfcfcf;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background: #9047af;
+    padding: 1px;
+    text-align: center;
+}
+
+/* Навигация с Flexbox */
+nav {
+    margin: 17px 50px 0 0;
+    /*padding: ;*/
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s, font-size 0.5s, margin 0.5s;
+
+}
+
+nav a:hover {
+    color: #5dd1af;
+    font-size: 20px;
+    margin-top: -3px;
+}
+
+/* Основной контент с Grid */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2rem;
+}
+
+/* Статья */
+.web_img{
+    width: 100%;
+    margin-top: 20px;
+}
+article {
+    background: #f9f9f9;
+    padding: 2rem;
+    border-radius: 8px;
+    animation: fadeIn 1s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    color: #4caf91;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    color: #5dd1af;
+    margin: 1.5rem 0 1rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* Карточки с Grid */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.card {
+    background: #fdf2f2;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    color: #9047af;
+    margin-bottom: 0.5rem;
+}
+
+/* Боковая панель */
+aside {
+    background: #fdfcf9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    height: fit-content;
+    text-decoration: none !important;
+}
+
+aside h3 {
+    margin-bottom: 1rem;
+    color: #5dd1af;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #ccc;
+    transition: padding-left 0.3s;
+    text-decoration: none;
+    color: #4caf91;
+}
+
+aside li:hover {
+    padding-left: 10px;
+    color: #4CAF50;
+}
+
+/* Подвал */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    article {
+        padding: 1rem;
+    }
+}

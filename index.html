@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDev</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/icon.png" type="image/x-icon">
+</head>
+<body>
+<header>
+    <h1 class="title">Основы веб-разработки</h1>
+    <nav>
+        <a href="#html">HTML</a>
+        <a href="#css">CSS</a>
+        <a href="#responsive">Адаптивность</a>
+    </nav>
+</header>
+
+<main class="container">
+    <article>
+        <h2>Введение</h2>
+        <p>
+            Современная веб-разработка использует семантическую верстку,
+            <b style="color: #8cc0ff;">CSS Grid и Flexbox</b> для создания удобных и адаптивных сайтов.
+            <img class="web_img" src="img/web-development.jpg">
+        </p>
+
+        <h2 id="html">Семантический HTML</h2>
+        <p>
+            <b style="color: #8cc0ff;">Семантически верная статья</b> — это веб-документ, в котором HTML-код используется строго по смыслу и назначению, отражая структуру контента, а не его внешний вид.<br><br>
+            Вместо универсальных тегов <code>&lt;div&gt;</code> применяются смысловые теги (например, <code>&lt;article&gt;</code>, <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;h1&gt;-&lt;h6&gt;</code>), что помогает браузерам и поисковым роботам лучше понимать и индексировать структуру страницы.<br><br>
+            <b style="color: #8cc0ff;">Основные принципы семантически верной статьи:</b><br>
+        <a style="text-decoration: underline">Использование HTML5-тегов:</a> Основной контент выделяется тегом <code>&lt;main&gt;</code>, а самостоятельный фрагмент — <code>&lt;article&gt;</code>.<br>
+            <a style="text-decoration: underline">Структурирование заголовков:</a> Соблюдается иерархия от <code>&lt;h1&gt;</code> (заголовок статьи) до <code>&lt;h6&gt;</code>, что помогает пользователю и роботам выстроить логику текста.<br>
+            <a style="text-decoration: underline">Логические блоки:</a> Навигация выделяется тегом <code>&lt;nav&gt;</code>, шапка — <code>&lt;header&gt;</code>, подвал — <code>&lt;footer&gt;</code>, а разделы статьи — <code>&lt;section&gt;</code>.<br>
+            <a style="text-decoration: underline">Списки и выделение:</a> Маркированные списки оформляются через <code>&lt;ul&gt;</code> или <code>&lt;ol&gt;</code>, а не через абзацы <code>&lt;p&gt;</code>, а цитаты — тегом <code>&lt;blockquote&gt;</code>.<br><br>
+            <a style="font-style: italic;">Семантические теги (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+            <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code>)
+            помогают структурировать контент и улучшают доступность сайта.</a>
+        </p>
+
+        <h2 id="css">CSS Grid и Flexbox</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>CSS Grid</h3>
+                <p>Двумерная система для создания макетов страницы</p>
+            </div>
+            <div class="card">
+                <h3>Flexbox</h3>
+                <p>Одномерная система для выравнивания элементов</p>
+            </div>
+            <div class="card">
+                <h3>Анимации</h3>
+                <p>Плавные переходы и эффекты для улучшения UX</p>
+            </div>
+        </div>
+        <section>
+            <h3 style="color: #8cc0ff;">Инструменты: Flexbox и Grid</h3>
+            <p>Для создания адаптивных макетов сегодня чаще всего используют два инструмента:</p>
+            <ul>
+                <li><strong style="color: #9047af;">Flexbox:</strong> идеален для выравнивания элементов в один ряд или столбец.</li>
+                <li><strong style="color: #9047af;">CSS Grid:</strong> лучший выбор для создания сложных сеток со строками и колонками.</li>
+            </ul>
+        </section>
+
+        <h2 id="responsive">Адаптивный дизайн</h2>
+        <section>
+            <p><strong style="color: #8cc0ff;">Адаптивный дизайн (Responsive Design)</strong> — это подход, при котором интерфейс подстраивается под размеры экрана, обеспечивая удобство чтения и навигации на любых устройствах.
+                Медиа-запросы позволяют изменять стили в зависимости от размера экрана.
+                Это обеспечивает корректное отображение сайта на телефонах, планшетах
+                и компьютерах.</p>
+        </section>
+
+        <section>
+            <h3 style="color: #8cc0ff;">Три столпа адаптивности</h3>
+
+            <h4 style="color: #9047af;">1. Резиновая сетка (Fluid Grid)</h4>
+            <p>Вместо фиксированных пикселей (px) используются относительные единицы: проценты (%), доли (fr) или единицы вьюпорта (vw). Это позволяет блокам растягиваться и сжиматься.</p>
+
+            <h4 style="color: #9047af;">2. Медиа-запросы (@media)</h4>
+            <p>Позволяют применять разные стили в зависимости от ширины экрана. Например, можно скрыть боковую панель на телефоне или уменьшить шрифт.</p>
+
+            <h4 style="color: #9047af;">3. Гибкие изображения</h4>
+            <p>Свойство <code>max-width: 100%</code> гарантирует, что картинка никогда не станет шире своего контейнера и не «разорвет» верстку на маленьком экране.</p>
+        </section>
+
+            <p style="font-style: italic; color: #501B1D">Изучив эти основы, вы сможете создавать сайты, которые одинаково хорошо выглядят и на iPhone, и на 27-дюймовом мониторе.</p>
+    </article>
+    </article>
+
+    <aside>
+        <h3>Содержание</h3>
+        <ul>
+            <li><a href="#html">Семантический HTML</a></li>
+            <li><a href="#css">CSS Grid и Flexbox</a></li>
+            <li><a href="#responsive">Адаптивность</a></li>
+        </ul>
+    </aside>
+</main>
+
+<footer>
+    <p>&copy; 2026 Статья о веб-разработке</p>
+</footer>
+</body>
+</html>
